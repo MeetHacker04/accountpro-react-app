@@ -1,0 +1,139 @@
+/* === Base Global Style === */
+
+body {
+    background: linear-gradient(135deg, #eef5ff, #ffffff);
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 60px;
+    /* So content doesn't hide behind navbar */
+}
+
+
+/* === Navbar === */
+
+.navbar {
+    background-color: #0d6efd !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    min-height: 55px;
+    padding: 0.4rem 1rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #fff !important;
+}
+
+.navbar .btn {
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+.navbar .btn-outline-light {
+    border: 1px solid #fff;
+}
+
+.navbar .btn:hover {
+    transform: scale(1.03);
+    transition: 0.2s ease;
+}
+
+
+/* === Page Container (Centers all pages) === */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 70px);
+}
+
+
+/* === Form Card === */
+
+form {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    transition: 0.3s ease;
+}
+
+form:hover {
+    transform: translateY(-3px);
+}
+
+form input {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+}
+
+form input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+form button {
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+
+/* === Headings === */
+
+h2 {
+    font-weight: 700;
+    color: #0d6efd;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+
+/* === Account Page Inputs === */
+
+.account-info input {
+    margin-bottom: 10px;
+}
+
+
+/* === Smooth transitions === */
+
+* {
+    transition: all 0.2s ease-in-out;
+}
+
+
+/* === Mobile Responsive Adjustments === */
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 55px;
+    }
+    .container {
+        padding: 20px;
+        min-height: calc(100vh - 60px);
+    }
+    form {
+        width: 95%;
+        padding: 1.5rem;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+    .navbar {
+        min-height: 50px !important;
+        padding: 0.3rem 1rem;
+    }
+    .navbar-brand {
+        font-size: 1rem;
+    }
+    .btn-sm {
+        padding: 4px 10px;
+        font-size: 0.85rem;
+    }
+}
